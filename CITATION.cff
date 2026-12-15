@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use or reference this Lean 4 formalization, please cite it as below."
 type: software
 title: "Fixed-Length Reliability Function of the Binary Symmetric Channel with Noiseless Feedback (Lean 4 Formalization)"
-version: "1.0.0"
+version: "1.0.1"
+doi: "10.5281/zenodo.25222511"
 date-released: "2026-12-15"
 license: MIT
 repository-code: "https://github.com/singletaps/bsc-feedback-reliability"

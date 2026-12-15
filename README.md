@@ -1,5 +1,8 @@
 # Fixed-length reliability of the BSC with noiseless feedback
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25222511.svg)](https://doi.org/10.5281/zenodo.25222511)
+[![Verify Lean 4 Formalization](https://github.com/singletaps/bsc-feedback-reliability/actions/workflows/ci.yml/badge.svg)](https://github.com/singletaps/bsc-feedback-reliability/actions/workflows/ci.yml)
+
 This standalone Lean 4 library proves the exact fixed-length noiseless-feedback reliability
 function of the Binary Symmetric Channel $\mathrm{BSC}(p)$ for all positive rates below
 capacity (matching the Berlekamp–Zigangirov straight-line / sphere-packing tangent curve).
