@@ -8,7 +8,7 @@
   ],
   "description": "Standalone Lean 4 (v4.36.0 / Mathlib v4.36.0) formalization proving the exact fixed-length noiseless-feedback reliability function E_f(R, p) = inf_{R/C <= t <= 1} ((1 - t) E_0(p) + t S(R/t, p)) = sup_{a >= 1} (min(E_0(p), B(a)) - (a - 1) R) of BSC(p) for all 0 < p < 1/2 and all positive rates 0 < R < C(p) = 1 - h_2(p), via a smooth hybrid Bregman infimal-convolution potential and a matching three-message triplet converse, together with the exact finite-blocklength optimum P_e^*(2, 3, 1/9) = 43/243 < 2/9. Verified with zero sorry, zero compiler warnings (--wfail), standard axioms only [propext, Classical.choice, Quot.sound], and full Lean kernel declaration replay.",
   "access_right": "open",
-  "license": "MIT",
+  "license": "mit",
   "keywords": [
     "Lean 4",
     "Mathlib",
@@ -18,5 +18,12 @@
     "noiseless feedback",
     "reliability function",
     "error exponent"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/singletaps/bsc-feedback-reliability",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
   ]
 }
