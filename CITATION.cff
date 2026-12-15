@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use or reference this Lean 4 formalization, please cite it as below."
+type: software
+title: "Fixed-Length Reliability Function of the Binary Symmetric Channel with Noiseless Feedback (Lean 4 Formalization)"
+version: "1.0.0"
+date-released: "2026-12-15"
+license: MIT
+repository-code: "https://github.com/singletaps/bsc-feedback-reliability"
+authors:
+  - name: "singletaps"
+keywords:
+  - "Lean 4"
+  - "formal verification"
+  - "information theory"
+  - "binary symmetric channel"
+  - "noiseless feedback"
+  - "reliability function"
+  - "error exponent"
+abstract: >-
+  Machine-checked Lean 4 formalization of the exact fixed-length noiseless-feedback
+  reliability function of the binary symmetric channel BSC(p) for all 0 < p < 1/2
+  and all positive rates 0 < R < C(p) = 1 - h_2(p), matching the straight-line
+  tangent / sphere-packing lower envelope, together with the exact finite-blocklength
+  optimum P_e^*(2, 3, 1/9) = 43/243 < 2/9. Built with zero sorry, zero warnings,
+  and full Lean kernel declaration replay depending only on standard axioms.

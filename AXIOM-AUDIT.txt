@@ -1,0 +1,55 @@
+BscFeedbackReliability | Lean 4.36.0 | Mathlib v4.36.0
+2026-12-15  WSL Ubuntu
+bash verify.sh
+
+Original handoff checks    7 / 7
+Named checks in this run   26 / 26 (including original checks)
+Original theorem types     174 / 174
+Warnings and errors        0
+Library source             10 files, 6816 lines
+Toolchain and dependencies pinned by lean-toolchain and lake-manifest.json.
+
+Output from Audit.lean and Replay.lean
+--------------------------------------
+'BscFeedbackReliability.exact_bsc_feedback_reliability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.exact_bsc_feedback_reliability_piecewise' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BscFeedbackReliability.bsc_feedback_converse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.bsc_feedback_achievability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.bsc_feedback_finite_achievability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.three_msg_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.burnashev_n2_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.bsc_feedback_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.bsc_feedback_operational' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.minAvgErrorProb_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.minAvgErrorProb_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.sum_bscProb_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.h2InvLeft_mem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.existsUnique_aStar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.existsUnique_RParam_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.bsc_transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.tangentBound_eq_piecewise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.tangentBound_eq_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.exists_dual_attaining_tangentBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.three_msg_greedy_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.threeMsgConst_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.triplet_converse_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.hybridPot_step_exp_avg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.minAvgErrorProb_three_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.minAvgErrorProb_n2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BscFeedbackReliability.burnashev_n2_rhs' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS  10 modules, 345 declarations within the allowlist
+BscFeedbackReliability   0 entries
+BscFeedbackReliability.Main   4 entries
+BscFeedbackReliability.Achievability   29 entries
+BscFeedbackReliability.Converse   93 entries
+BscFeedbackReliability.Counterexample   5 entries
+BscFeedbackReliability.Duality   5 entries
+BscFeedbackReliability.HybridPotential   132 entries
+BscFeedbackReliability.ThreeMessage   173 entries
+BscFeedbackReliability.Analytics   88 entries
+BscFeedbackReliability.Defs   87 entries
+Excluded 4 compiler-generated recursion helpers
+Dependency closure  29304 declarations, axioms [Quot.sound, Classical.choice, propext]
+PASS  10 modules, 612 declarations, 507 theorem entries
